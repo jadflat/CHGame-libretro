@@ -1,12 +1,12 @@
 # Software Information
 display_name = "CHGame (CHGame Retro)"
 authors = "joyrider3774|jadflat"
-supported_extensions = "chg|bin|hex|elf"
+supported_extensions = "chg|chgame|bin|hex|elf"
 corename = "CHGame"
 categories = "Emulator"
 license = "MIT"
 permissions = ""
-display_version = "0.6"
+display_version = "0.10"
 
 # Hardware Information
 manufacturer = "Kevin Bates"

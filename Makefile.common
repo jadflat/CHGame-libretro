@@ -7,6 +7,6 @@ INCFLAGS := -I$(EMU_DIR) -I$(LIBRETRO_DIR)
 SOURCES_C := $(LIBRETRO_DIR)/libretro.c \
              $(EMU_DIR)/rv32.c $(EMU_DIR)/bus.c $(EMU_DIR)/machine.c $(EMU_DIR)/st7735.c \
              $(EMU_DIR)/audio.c $(EMU_DIR)/piezo_filter.c $(EMU_DIR)/loader.c \
-             $(EMU_DIR)/sdspi.c $(EMU_DIR)/sdcard.c $(EMU_DIR)/bootloader_image.c
+             $(EMU_DIR)/sdspi.c $(EMU_DIR)/sdcard.c $(EMU_DIR)/bootloader_image.c $(EMU_DIR)/board.c $(EMU_DIR)/cart.c $(EMU_DIR)/inflate.c
 
 COREDEFINES := -DSDCARD_LABEL=\"CHGAME\"

@@ -8,7 +8,7 @@ screen, the buzzer, the microSD card and the real bootloader.
 
 | | |
 |---|---|
-| Content | `.chg` (also `.bin`, `.hex`, `.elf`) |
+| Content | `.chg`, `.chgame` (also `.bin`, `.hex`, `.elf`; a raw `.bin`/`.hex` runs as a rev0 board) |
 | Video | 128 x 128, 60 frames a second, aspect 1:1; an option sends it at 2x-6x, nearest neighbour |
 | Audio | the buzzer at 48 kHz: the bare pin signal or a piezo-like filter, volume |
 | Saves | the flash pages a game writes, as `<game>.sav` in RetroArch's save folder |

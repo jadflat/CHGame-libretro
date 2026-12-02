@@ -5,7 +5,7 @@ cd "$(dirname "$0")"
 ZIG=${ZIG:-zig}
 CFLAGS="-std=c11 -O3 -Wall -Wno-unused-parameter -Iemu/src -Ilibretro -DSDCARD_LABEL='\"CHGAME\"'"
 SRC="libretro/libretro.c emu/src/rv32.c emu/src/bus.c emu/src/machine.c emu/src/st7735.c emu/src/audio.c
-     emu/src/piezo_filter.c emu/src/loader.c emu/src/sdspi.c emu/src/sdcard.c emu/src/bootloader_image.c"
+     emu/src/piezo_filter.c emu/src/loader.c emu/src/sdspi.c emu/src/sdcard.c emu/src/bootloader_image.c emu/src/board.c emu/src/cart.c emu/src/inflate.c"
 mkdir -p build
 what=${1:-windows}
 if [ "$what" = windows ] || [ "$what" = all ]; then
